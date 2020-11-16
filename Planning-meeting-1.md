@@ -7,15 +7,8 @@
     - 김진관 : kkole3897
     - 박인서 : passwd10
     - 양아림 : ahrimy
-- 코드 리뷰 및 PR Merge
-    - 7시 이전에 PR
-    - 다음날 코어 타임 시작 전까지 Review 및 수정
-    - Conflict 나면 코드 작성자 이외의 사람이 해결하고 Merge
-- 브랜치 전략
-    - Fork
-    - upstream dev, master (git flow 변형)
-    - origin, local은 마음대로 해도 상관 없음
-    - feature/issues -> origin -> develop(upstream) -> master(upstream)
+- 코드 리뷰 및 PR Merge 관련 규칙 결정
+- 브랜치 전략 결정
 - 깃헙 액션
 - 이슈관리
     - 효용이 없었다. 나중에 변경이 너무 많다.
