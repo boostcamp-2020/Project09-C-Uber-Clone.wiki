@@ -5,6 +5,7 @@
 ### 🤝 Rules
 - [Ground Rules](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Ground-Rules)
 - [Conventions](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Conventions)
+- [Branch strategy](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Branch-strategy)
 
 <hr/>
 
