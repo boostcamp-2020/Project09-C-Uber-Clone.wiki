@@ -1,8 +1,4 @@
 ### 🗂 Project
-- [Client 기능 명세서]()
-- [Server 기능 명세서]()
-- [DB 모델]()
-
 
 ### ❗️ Ground Rules
 - [Common]()
