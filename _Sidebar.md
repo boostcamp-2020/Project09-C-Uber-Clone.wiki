@@ -1,5 +1,6 @@
 ## 🏡[Home](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki)
 ### 🗂 Project
+- [기술 스택](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Technology-stack)
 - 기획서
 - DB 모델
 ### ❗ Rules
