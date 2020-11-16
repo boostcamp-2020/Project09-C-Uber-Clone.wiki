@@ -25,6 +25,7 @@
 #     본문에 여러줄의 메시지를 작성할 땐 "-"로 구분
 # ------------------
 ```
+> [template 적용 방법](https://bkjeon1614.tistory.com/620)
 
 ### PR
 
@@ -35,6 +36,7 @@
 ```
 
 - PR, Issue에 assignee, label 등 tag
+> [template 적용 방법](https://soft.plusblog.co.kr/66)
 
 
 ### Issue
@@ -55,3 +57,4 @@
 - 그래서 우리는 이렇게 하자
 
 ```
+> [template 적용 방법](https://soft.plusblog.co.kr/66)
