@@ -12,7 +12,7 @@
 <details>
   <summary><b>📝 Planning meeting</b></summary>
   <ul>
-    <li><a href=''>Week 1</a></li>
+    <li><a href='https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Planning-meeting-1'>Week 1</a></li>
   </ul>
 </details>
 
