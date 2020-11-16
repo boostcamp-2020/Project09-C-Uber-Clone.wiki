@@ -3,9 +3,9 @@
 - 기획서
 - DB 모델
 ### ❗ Rules
-- [Ground Rules](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Ground-Rules)
-- [Conventions](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Conventions)
-- [Branch strategy](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Branch-strategy)
+- [그라운드 룰](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Ground-Rules)
+- [컨벤션](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Conventions)
+- [브랜치 전략](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Branch-strategy)
 
 <hr/>
 
