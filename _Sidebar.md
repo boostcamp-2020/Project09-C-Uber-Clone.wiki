@@ -2,7 +2,7 @@
 ### 🗂 Project
 - [기술 스택](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Technology-stack)
 - [Flow chart](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Flow-chart)
-- 기획서
+- [기획서](https://docs.google.com/presentation/d/1moDiQaDX7CBxJQhMrFzbJS6rHkEVXngaiNULkND8KuY/edit?usp=sharing)
 - DB 모델
 ### ❗ Rules
 - [그라운드 룰](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Ground-Rules)
