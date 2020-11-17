@@ -5,7 +5,7 @@
 - [기획서](https://docs.google.com/presentation/d/1moDiQaDX7CBxJQhMrFzbJS6rHkEVXngaiNULkND8KuY/edit?usp=sharing)
 - DB 모델
 
-### Prototype
+### 💡Prototype
 - [인증](https://www.figma.com/proto/1mvtC7Pya6zXawc6cyic1R/Uber-Clone-UI?node-id=6%3A932&scaling=scale-down)
 - [라이더](https://www.figma.com/proto/1mvtC7Pya6zXawc6cyic1R/Uber-Clone-UI?node-id=8%3A75&scaling=scale-down)
 - [드라이버](https://www.figma.com/proto/1mvtC7Pya6zXawc6cyic1R/Uber-Clone-UI?node-id=10%3A2&scaling=scale-down)
