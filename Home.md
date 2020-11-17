@@ -9,7 +9,7 @@
 | **[김진관](https://github.com/kkole3897)** | **[박인서](https://github.com/passwd10)** | **[양아림](https://github.com/ahrimy)** | **[이헌준](https://github.com/kkirico)** |
 
 ### 📅Records
-| 기획회의 | 월 | 화 | 수 | 목 | 금 | 토 | 일 | 회고 | 
+| 기획회의 | 월 | 화 | 수 | 목 | 금 | 토 | 일 | 그룹회고 | 
 |--------| ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | --- | --- | --- |
  |[Week 1](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Planning-meeting-1)| [16](https://www.notion.so/1-a970fd2b316d4833a7061d6d285b21f6) | [17](https://www.notion.so/1-9a8c0b655af748b992bf65ec02650b93) | [18](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Daily-Scrum-1#20201118)| [19](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Daily-Scrum-1#20201119) | [20](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Daily-Scrum-1#20201120) |21 | 22 | [Week 1]() |
 |Week 2| [23]() | [24]() | [25]() | [26]() | [27]() | 28 | 29 | [Week 2]() |
