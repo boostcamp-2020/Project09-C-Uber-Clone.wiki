@@ -2,8 +2,7 @@
 ### 🗂 Project
 - [기술 스택](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Technology-stack)
 - [Flow chart](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Flow-chart)
-- [기획서](https://docs.google.com/presentation/d/1moDiQaDX7CBxJQhMrFzbJS6rHkEVXngaiNULkND8KuY/edit#slide=id.gac1a43fcc2_1_260)
-- [UI](https://www.figma.com/file/1mvtC7Pya6zXawc6cyic1R/Uber-Clone-UI)
+- 기획서
 - DB 모델
 ### ❗ Rules
 - [그라운드 룰](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Ground-Rules)
