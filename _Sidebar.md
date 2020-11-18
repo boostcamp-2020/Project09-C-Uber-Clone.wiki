@@ -8,7 +8,7 @@
 ### 💡Prototype
 - [인증](https://www.figma.com/proto/1mvtC7Pya6zXawc6cyic1R/Uber-Clone-UI?node-id=6%3A932&scaling=scale-down)
 - [라이더](https://www.figma.com/proto/1mvtC7Pya6zXawc6cyic1R/Uber-Clone-UI?node-id=8%3A75&scaling=scale-down)
-- [드라이버](https://www.figma.com/proto/1mvtC7Pya6zXawc6cyic1R/Uber-Clone-UI?node-id=10%3A2&scaling=scale-down)
+- [드라이버](https://www.figma.com/proto/1mvtC7Pya6zXawc6cyic1R/Uber-Clone-UI?node-id=163%3A23&scaling=scale-down)
 
 ### ❗ Rules
 - [그라운드 룰](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Ground-Rules)
