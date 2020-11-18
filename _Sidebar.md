@@ -3,6 +3,7 @@
 - [기술 스택](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Technology-stack)
 - [Flow chart](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Flow-chart)
 - [기획서](https://docs.google.com/presentation/d/1moDiQaDX7CBxJQhMrFzbJS6rHkEVXngaiNULkND8KuY/edit?usp=sharing)
+- [기능명세서](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Feature-List)
 - DB 모델
 
 ### 💡Prototype
