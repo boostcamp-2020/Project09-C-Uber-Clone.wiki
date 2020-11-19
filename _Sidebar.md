@@ -29,7 +29,7 @@
 <details>
   <summary><b>📝 Daily Scrum</b></summary>
   <ul>
-    <li><a href=''>Week 1</a></li>
+    <li><a href='https://www.notion.so/c40d2ff0c0ad414d8290884a0d6b096a?v=151464b1a3474ff499afe3fa98f1c0c8'>Week 1</a></li>
   </ul>
 </details>
 
