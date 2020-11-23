@@ -34,15 +34,8 @@
 </details>
 
 <details>
-  <summary><b>📝 Peer Session</b></summary>
-  <ul>
-    <li><a href=''>Week 1</a></li>
-  </ul>
-</details>
-
-<details>
   <summary><b>📝 Retrospective </b></summary>
   <ul>
-    <li><a href=''>Week 1</a></li>
+    <li><a href='https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Retrospective-1'>Week 1</a></li>
   </ul>
 </details>
