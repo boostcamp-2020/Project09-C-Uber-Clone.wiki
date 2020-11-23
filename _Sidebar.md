@@ -20,16 +20,16 @@
 <hr/>
 
 <details>
-  <summary><b>📝 Planning meeting</b></summary>
+  <summary><b>📝 Daily Scrum</b></summary>
   <ul>
-    <li><a href='https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Planning-meeting-1'>Week 1</a></li>
+    <li><a href='https://www.notion.so/c40d2ff0c0ad414d8290884a0d6b096a?v=151464b1a3474ff499afe3fa98f1c0c8'>Link</a></li>
   </ul>
 </details>
 
 <details>
-  <summary><b>📝 Daily Scrum</b></summary>
+  <summary><b>📝 Planning meeting</b></summary>
   <ul>
-    <li><a href='https://www.notion.so/c40d2ff0c0ad414d8290884a0d6b096a?v=151464b1a3474ff499afe3fa98f1c0c8'>Week 1</a></li>
+    <li><a href='https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Planning-meeting-1'>Week 1</a></li>
   </ul>
 </details>
 
