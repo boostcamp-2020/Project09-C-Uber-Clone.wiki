@@ -40,3 +40,10 @@
     <li><a href='https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Retrospective-1'>Week 1</a></li>
   </ul>
 </details>
+
+<details>
+  <summary><b>📝 Mentor meeting </b></summary>
+  <ul>
+    <li><a href='https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Metor-meeting-1'>2020-11-25</a></li>
+  </ul>
+</details>
