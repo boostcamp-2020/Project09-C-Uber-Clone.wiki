@@ -5,7 +5,8 @@
 - [기획서](https://docs.google.com/presentation/d/1moDiQaDX7CBxJQhMrFzbJS6rHkEVXngaiNULkND8KuY/edit?usp=sharing)
 - [기능명세서](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Feature-List)
 - DB 모델
-- [Backlog](https://docs.google.com/spreadsheets/d/1kpEvOOr6cCK0YKUocBkjjaVOwnI4LHFpKrRn-rYKC90/edit?usp=sharing)
+- [Issue List](https://docs.google.com/spreadsheets/d/1kpEvOOr6cCK0YKUocBkjjaVOwnI4LHFpKrRn-rYKC90/edit?usp=sharing)
+- [Roadmap](https://docs.google.com/spreadsheets/d/1kpEvOOr6cCK0YKUocBkjjaVOwnI4LHFpKrRn-rYKC90/edit#gid=782776278)
 
 ### 💡Prototype
 - [인증](https://www.figma.com/proto/1mvtC7Pya6zXawc6cyic1R/Uber-Clone-UI?node-id=6%3A932&scaling=scale-down)
