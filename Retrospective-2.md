@@ -1,5 +1,4 @@
-# Uber-C조 공유문서
-
+## 피어세션 내용 공유
 각 조별 멘토 피드백 내용.
 
 - a조: 리프레시토큰 저장위치는 토큰에 저장해라(세션 사용해라)
@@ -10,18 +9,6 @@
 
 인서팍 : apollo와 GraphQl등의 우리가 사용하는 기술스택과 관련된 질문들을 정리하고 주말동안 공부해서 공유하자!
 :v: X3
-
-## 질문 목록
-
-- Apollo Client는 어떻게 캐싱을하고, cache를 어디에 저장하는가?(이헌준)
-- Apollo Server는 어떻게 GraphQL을 파싱하는가? (양아림)
-- Apollo Client와 Apollo Server를 동시에 쓰면 어떤 장점이 있는가? (박인서)
-- GraphQL에 Apollo 를 사용한 이유는? (박인서)
-- directive를 사용한 이유는? (양아림)
-- apollo client의 상태 관리 방법? (김진관)
-- apollo client의 동작 flow는?(이헌준)
-- apollo server의 동작 flow는? (김진관)
-- 중간에 핸드폰이 꺼지면 어떻게 되는가?(x)
 
 ## 회고
 
