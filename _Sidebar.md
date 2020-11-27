@@ -18,6 +18,9 @@
 - [컨벤션](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Conventions)
 - [브랜치 전략](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Branch-strategy)
 
+### 📚 Studies
+- [주제 정리](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Study-overview)
+
 <hr/>
 
 <details>
