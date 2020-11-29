@@ -142,4 +142,4 @@ const server = new ApolloServer({
   }
 });
 ```
-- [Schema directives](https://www.graphql-tools.com/docs/schema-directives/#using-schema-directives):`graphql-tools` 를 이용한 custom directives  
+- [Schema directives](https://www.graphql-tools.com/docs/schema-directives/#using-schema-directives): `graphql-tools` 를 이용한 custom directives  
