@@ -21,6 +21,9 @@
 ### 📚 Studies
 - [주제](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Study-overview)
 
+### 🔫Trouble Shooting
+- [지도를 드래그하여 Marker 찍기](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/%EC%A7%80%EB%8F%84%EB%A5%BC-%EB%93%9C%EB%9E%98%EA%B7%B8%ED%95%98%EC%97%AC-Marker-%EC%B0%8D%EA%B8%B0)
+
 <hr/>
 
 <details>
@@ -59,13 +62,5 @@
   <summary><b>📝 Mentor meeting </b></summary>
   <ul>
     <li><a href='https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Mentor-meeting-1'>2020-11-25</a></li>
-  </ul>
-</details>
-
-
-<details>
-  <summary><b>📝 Trouble Shooting </b></summary>
-  <ul>
-    <li><a href='https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/%EC%A7%80%EB%8F%84%EB%A5%BC-%EB%93%9C%EB%9E%98%EA%B7%B8%ED%95%98%EC%97%AC-Marker-%EC%B0%8D%EA%B8%B0'>지도를 드래그하여 Marker 찍기</a></li>
   </ul>
 </details>
