@@ -1,5 +1,6 @@
 ## Directives (지시어)
 - 변수를 사용하여 쿼리의 구조와 형태를 동적으로 변경하기 위한 GraphQL 의 기능
+- version 관리를 `@deprecated` 등을 통해서 쉽게 할 수 있다.
 - field 나 fragment등에 삽입 될 수 있다.
 - Directives가 삽입되는 순서에 따라서 동작이 달라진다.
 - **[Directive Definition](http://spec.graphql.org/draft/#sel-DAHnBFDBAAADLCBmmJ)**: Directives 정의 방법
