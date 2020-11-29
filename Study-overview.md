@@ -5,7 +5,7 @@
 - Apollo Client와 Apollo Server를 동시에 쓰면 어떤 장점이 있는가? (박인서)
 - GraphQL에 Apollo 를 사용한 이유는? (박인서)
 - directive를 사용한 이유는? (양아림)
-- apollo client의 상태 관리 방법? (김진관)
+- [apollo client의 상태 관리 방법? (김진관)](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Apollo-Client%EC%9D%98-%EC%83%81%ED%83%9C-%EA%B4%80%EB%A6%AC-%EB%B0%A9%EB%B2%95)
 - apollo client의 동작 flow는?(이헌준)
 - apollo server의 동작 flow는? (김진관)
 
