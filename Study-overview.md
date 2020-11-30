@@ -1,6 +1,6 @@
 ## 기술공유 주제
 
-- Apollo Client는 어떻게 캐싱을하고, cache를 어디에 저장하는가?(이헌준)
+- [Apollo Client는 어떻게 캐싱을하고, cache를 어디에 저장하는가?(이헌준)](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Apollo-Client's-Cache)
 - Apollo Server는 어떻게 GraphQL을 파싱하는가? (양아림)
 - Apollo Client와 Apollo Server를 동시에 쓰면 어떤 장점이 있는가? (박인서)
 - GraphQL에 Apollo 를 사용한 이유는? (박인서)
