@@ -22,6 +22,8 @@
 - [주제](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Study-overview)
 - [Directives](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Directives)
 - [Apollo](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Apollo%EC%99%80-%EA%B4%80%EB%A0%A8%ED%95%9C-references)
+- [Apollo Client-local](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Apollo-Client%EC%9D%98-%EC%83%81%ED%83%9C-%EA%B4%80%EB%A6%AC-%EB%B0%A9%EB%B2%95)
+- [GraphQL Execution]()
 
 ### 🔫Trouble Shooting
 - [지도를 드래그하여 Marker 찍기](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/%EC%A7%80%EB%8F%84%EB%A5%BC-%EB%93%9C%EB%9E%98%EA%B7%B8%ED%95%98%EC%97%AC-Marker-%EC%B0%8D%EA%B8%B0)
