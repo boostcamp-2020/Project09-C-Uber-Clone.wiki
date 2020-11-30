@@ -20,7 +20,7 @@
 
 ### 📚 Studies
 - [주제](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Study-overview)
-- [Directives](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Directives)
+- [Schema Directives](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Directives)
 - [Apollo](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Apollo%EC%99%80-%EA%B4%80%EB%A0%A8%ED%95%9C-references)
 - [Apollo Client-Local State](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Apollo-Client%EC%9D%98-%EC%83%81%ED%83%9C-%EA%B4%80%EB%A6%AC-%EB%B0%A9%EB%B2%95)
 - [GraphQL Execution](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Apollo-server-flow)
