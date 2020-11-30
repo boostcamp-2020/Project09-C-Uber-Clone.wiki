@@ -1,3 +1,5 @@
+> 작성자: J054 김진관
+
 정확하게 Apollo server에 대한 동작 방식에 대해 자세하게 설명하고 있는 글을 찾기 힘들어서 GraphQL query가 전반적으로 어떻게 실행되는지에 대해서 정리한다. 아마 Apollo는 GraphQL의 구현체로 query를 implement하고 실행하는데 도움을 주는 라이브러리이지 않을까 하는 생각을 하고 있다.
 
 # Execution
