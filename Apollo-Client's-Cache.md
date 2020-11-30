@@ -1,4 +1,6 @@
-#### Apollo Client는 어떻게 캐싱을하고, cache를 어디에 저장하는가?(이헌준)
+> 작성자: J166 이헌준
+
+#### Apollo Client는 어떻게 캐싱을하고, cache를 어디에 저장하는가?
 아폴로클라이언트는 GraphQL 쿼리의 결과를 normalize(정규화)하여 in-memory cache에 저장한다. 이로써, 클라이언트는 같은 정보를 요청하는 이후의 쿼리에 대하여 불필요한 네트워크 요청을 하지 않아도 된다. (Inmemory Cache 클래스는 @apollo/client 패키지에서 제공된다.)
 
 - Data Normalization
