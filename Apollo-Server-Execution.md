@@ -1,7 +1,6 @@
-## Apollo server
-### class `ApolloServer`
-#### options
-##### Schema options
+## class `ApolloServer`
+### options
+#### Schema options
 - `typeDefs`
     - GraphQL 의 schema 를 나타내는 Document or documents
     - gql 태그를 사용하여 SDL(Schema Definition Language)로 나타냄  
@@ -35,18 +34,18 @@
 - `formatError`
 - `formatResponse`
 - `apollo`
-##### Lifecycle options
+#### Lifecycle options
 - `plugins`
 - `stopOnTerminationSignals`
-##### Debugging options
+#### Debugging options
 - `playground`
 - `debug`
 - `logger`
 - `mocks`
 - `mockEntireSchema`
 
-#### ApolloServer instance
-##### typeDefs
+### ApolloServer instance
+#### typeDefs
 ```javascript=
 const typeDefs = gql`
   # A library has a branch and books
@@ -72,13 +71,14 @@ const typeDefs = gql`
   }
 `;
 ```
+
 ###### Naming Conventions
 - Field names: camelCase
 - Type names: PascalCase
 - Enum names Pascalcase
 - Enum values ALL_CAPS
 
-##### resolvers
+#### resolvers
 ```javascript=
 // Resolver map
 const resolvers = {
