@@ -1,3 +1,5 @@
+> 작성자: J083 박인서
+
 > Apollo를 사용하는 이유, Apollo의 장단점, Apollo Client, Apollo Server의 대안이 되는 라이브러리 등에 관한 글을 모아 정리하려했으나 그 양이 너무 방대하고 한번에 와닿는 개념들이 많지않아서 우선 찾아본 글들의 링크로 대체하겠습니다.
 
 - [GraphQL이란 무엇인가요?](https://www.redhat.com/ko/topics/api/what-is-graphql)
