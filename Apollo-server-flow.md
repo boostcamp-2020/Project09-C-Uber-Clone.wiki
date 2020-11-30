@@ -34,7 +34,7 @@ type Starship {
 
 query가 어떤식으로 동작하는지 알아보기 전에 요청과 응답을 보면 다음과 같다.
 
-```json
+```
 // request
 {
   human(id: 1002) {
