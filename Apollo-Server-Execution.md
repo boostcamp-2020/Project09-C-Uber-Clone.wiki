@@ -1,3 +1,5 @@
+> 작성자: J113 양아림
+
 ## class `ApolloServer`
 ### options
 #### Schema options
