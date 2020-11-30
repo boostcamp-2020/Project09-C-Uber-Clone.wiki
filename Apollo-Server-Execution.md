@@ -192,7 +192,7 @@ ApolloServer {
   onHealthCheck: undefined
 }
 ```
-## Apollo Server 의 GraphQL 실행 과정
+## Apollo Server 의 GraphQL request 처리 과정
 ### Parsing the query
 - 문자열을 AST(Abstract Syntax Tree)로 parsing 한다
 - 이 과정에서 에러가 나면 실행을 중단하고 client에게 에러를 return한다.
