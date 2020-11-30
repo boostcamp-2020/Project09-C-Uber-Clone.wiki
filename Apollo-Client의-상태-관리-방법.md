@@ -1,3 +1,5 @@
+> 작성자: J054 김진관
+
 # Local State
 
 Apollo Client는 local state와 remotely fetched state를 하나의 API로 관리할 수 있다.
