@@ -44,8 +44,8 @@
 - `mocks`
 - `mockEntireSchema`
 
-### ApolloServer instance
-#### typeDefs
+## ApolloServer instance
+### typeDefs
 ```javascript=
 const typeDefs = gql`
   # A library has a branch and books
@@ -72,13 +72,13 @@ const typeDefs = gql`
 `;
 ```
 
-###### Naming Conventions
+##### Naming Conventions
 - Field names: camelCase
 - Type names: PascalCase
 - Enum names Pascalcase
 - Enum values ALL_CAPS
 
-#### resolvers
+### resolvers
 ```javascript=
 // Resolver map
 const resolvers = {
@@ -116,7 +116,7 @@ const resolvers = {
   // },
 };
 ```
-#### instance
+### instance
 - ApolloServer instance를 생성할때 설정한 값에 따라서 아래와 같은 instance가 생성됨
 ```shell=
 ApolloServer {
@@ -192,13 +192,13 @@ ApolloServer {
   onHealthCheck: undefined
 }
 ```
-### Apollo Server 의 GraphQL 실행 과정
-#### Parsing the query
+## Apollo Server 의 GraphQL 실행 과정
+### Parsing the query
 - 문자열을 AST(Abstract Syntax Tree)로 parsing 한다
 - 이 과정에서 에러가 나면 실행을 중단하고 client에게 에러를 return한다.
-#### Validation
+### Validation
 - type, arguments, return field 등이 정의된 schema 와 맞는지 확인한다.
-#### Execution  
+### Execution  
 <div>
 <img src='https://wp.apollographql.com/wp-content/uploads/2020/03/1_tSO8TeQ9mYNWRzA2FqYlsQ.png'/>
 </div>  
