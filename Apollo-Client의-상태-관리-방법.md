@@ -4,7 +4,7 @@ Apollo Client는 local state와 remotely fetched state를 하나의 API로 관�
 
 사용자는 `localStorage`나 Apollo Client cache 등과 같이 원하는 방식으로 어플리케이션의 local state를 저장할 수 있다. 사용자는 local data를 특정 field로 쿼리를 보낼 때 local data를 어떻게 fetch할 지 정의하면 된다. 또한 하나의 쿼리에 local에서 받아올 field와 remote에서 받아올 field를 모두 포함할 수 있다.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7c182502-1426-492f-8772-c32734a4faa1/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7c182502-1426-492f-8772-c32734a4faa1/Untitled.png)
+![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/7c182502-1426-492f-8772-c32734a4faa1/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20201130%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20201130T011618Z&X-Amz-Expires=86400&X-Amz-Signature=4f2c8ac2cee01c26dc84ad5096e66a4571eec1a4ac9337c90af7bcee8a7bda7e&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
 
 위의 flow를 위해서 Apollo Client 3에서는 두 가지 보완적인 local state 관리 방법을 제시한다. `field policies`와 `reactive variables`
 
