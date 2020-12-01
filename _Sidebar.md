@@ -29,6 +29,7 @@
 
 ### 🔫Trouble Shooting
 - [지도를 드래그하여 Marker 찍기](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/%EC%A7%80%EB%8F%84%EB%A5%BC-%EB%93%9C%EB%9E%98%EA%B7%B8%ED%95%98%EC%97%AC-Marker-%EC%B0%8D%EA%B8%B0)
+- [라이더와 드라이버 매칭 과정 로직 설계](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Matching-login)
 
 <hr/>
 
