@@ -6,7 +6,7 @@
 - [Flow chart](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Flow-chart)
 - [기획서](https://docs.google.com/presentation/d/1moDiQaDX7CBxJQhMrFzbJS6rHkEVXngaiNULkND8KuY/edit?usp=sharing)
 - [기능명세서](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Feature-List)
-- DB 모델
+- [DB 모델](https://www.erdcloud.com/d/fgWyYsXXYm3X9yptZ)
 
 ### 💡Prototype
 - [인증](https://www.figma.com/proto/1mvtC7Pya6zXawc6cyic1R/Uber-Clone-UI?node-id=6%3A932&scaling=scale-down)
