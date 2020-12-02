@@ -17,3 +17,5 @@
 - [GraphQL의 아키텍쳐](https://www.tutorialspoint.com/graphql/graphql_architecture.htm)
 
 - [Apollo의 장단점과 Apollo Client와 Apollo Server의 대안](https://www.robinwieruch.de/why-apollo-advantages-disadvantages-alternatives)
+
+- [GraphQL에서 `input` 타입을 왜 사용할까?](https://velog.io/@cadenzah/graphql-input-type)
