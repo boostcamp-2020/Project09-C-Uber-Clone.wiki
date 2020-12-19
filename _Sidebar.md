@@ -28,7 +28,7 @@
 - [Apollo Client Execution](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Apollo-client-%EB%8F%99%EC%9E%91-flow)
 - [Mongoose-Populate](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Mongoose%EC%97%90%EC%84%9C-%EC%B0%B8%EC%A1%B0-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95(SQL%EC%9D%98-Join%EC%B2%98%EB%9F%BC):-Populate)
 
-### 🔫Trouble Shooting
+### 🔫 Trouble Shooting
 - [지도를 드래그하여 Marker 찍기](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/%EC%A7%80%EB%8F%84%EB%A5%BC-%EB%93%9C%EB%9E%98%EA%B7%B8%ED%95%98%EC%97%AC-Marker-%EC%B0%8D%EA%B8%B0)
 - [라이더와 드라이버 매칭 과정 로직 설계](https://github.com/boostcamp-2020/Project09-C-Uber-Clone/wiki/Matching-login)
 
